@@ -17,7 +17,7 @@ You only have to do this once. When there's a new version the app lets you know 
 
 ## Support
 
-The app is free and will stay that way. If it's been useful and you feel like buying me a coffee, you can do it through [PayPal](https://www.paypal.com/paypalme/kcheerno). Totally optional, but much appreciated.
+The app is free. If it's been useful and you feel like buying me a coffee, you can do it through [PayPal](https://www.paypal.com/paypalme/kcheerno). Totally optional, but much appreciated.
 
 ## License
 
